@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "FluteMobileSDK",
     platforms: [
-        .iOS(.v18)
+        .iOS("18.5")
     ],
     products: [
         .library(
@@ -21,20 +21,20 @@ let package = Package(
         .package(url: "https://github.com/apple/swift-http-types.git", from: "1.0.0"),
         // Required for CloudCommerce.xcframework
         // Pinned to exact version for supply chain security (third-party crypto library)
-        .package(url: "https://github.com/krzyzanowskim/CryptoSwift.git", exact: "1.8.4"),
-        .package(url: "https://github.com/apple/swift-asn1.git", from: "1.2.0"),
-        .package(url: "https://github.com/apple/swift-certificates.git", from: "1.0.0"),
+        .package(url: "https://github.com/krzyzanowskim/CryptoSwift.git", exact: "1.9.0"),
+        .package(url: "https://github.com/apple/swift-asn1.git", from: "1.5.0"),
+        .package(url: "https://github.com/apple/swift-certificates.git", from: "1.17.0"),
     ],
     targets: [
         .binaryTarget(
             name: "Flute",
-            url: "https://github.com/getflute/flute-sdk-for-ios/releases/download/v1.2.0/Flute.xcframework.zip",
-            checksum: "e1d76d51d347fc231e0d8346d287dbcd5b4358e69757023e742f1a0a9c294546"
+            url: "https://github.com/getflute/flute-sdk-for-ios/releases/download/v1.3.0/Flute.xcframework.zip",
+            checksum: "6f2f385996fb752c8439109afecbfe6ee0bfafed19a72bdb5c460c17f98c0146"
         ),
         .binaryTarget(
             name: "CloudCommerce",
-            url: "https://github.com/getflute/flute-sdk-for-ios/releases/download/v1.2.0/CloudCommerce.xcframework.zip",
-            checksum: "52b1ac43e6a3d1384d9fa4cc6c098fc940c8c50a6ab5285e358bc5eeeeab1519"
+            url: "https://github.com/getflute/flute-sdk-for-ios/releases/download/v1.3.0/CloudCommerce.xcframework.zip",
+            checksum: "22d825fd138a38fb1469b7a99338ac1c7cece23503db895d5a2b5d5626f33412"
         ),
         .target(
             name: "FluteMobileSDK",

@@ -4,8 +4,8 @@ Official iOS SDK for Flute Payment Platform - enables Tap to Pay on iPhone and p
 
 ## Requirements
 
-- iOS 18.0+
-- Xcode 16.0+
+- iOS 18.5+
+- Xcode 27.2+
 - Swift 6.0+
 - **Physical iPhone XS or later** (Tap to Pay is not supported on simulators)
 - [Apple Sandbox Account](https://developer.apple.com/help/app-store-connect/test-in-app-purchases/create-a-sandbox-apple-account/) for testing
