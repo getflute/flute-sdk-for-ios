@@ -28,13 +28,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Flute",
-            url: "https://github.com/getflute/flute-sdk-for-ios/releases/download/v1.3.0/Flute.xcframework.zip",
-            checksum: "6f2f385996fb752c8439109afecbfe6ee0bfafed19a72bdb5c460c17f98c0146"
+            url: "https://github.com/getflute/flute-sdk-for-ios/releases/download/v1.3.1/Flute.xcframework.zip",
+            checksum: "720b15943f9e3775c2f2586d68d69f04691aab032f0dc7c480056f9c095bf2d3"
         ),
         .binaryTarget(
             name: "CloudCommerce",
-            url: "https://github.com/getflute/flute-sdk-for-ios/releases/download/v1.3.0/CloudCommerce.xcframework.zip",
-            checksum: "22d825fd138a38fb1469b7a99338ac1c7cece23503db895d5a2b5d5626f33412"
+            url: "https://github.com/getflute/flute-sdk-for-ios/releases/download/v1.3.1/CloudCommerce.xcframework.zip",
+            checksum: "abcfbe70741cd74efe0da5d3c9da614089165a8ae77d829b159c55d15409e88a"
         ),
         .target(
             name: "FluteMobileSDK",

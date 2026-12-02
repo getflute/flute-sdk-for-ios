@@ -12,7 +12,7 @@ import Foundation
 // Example: Flute.FluteMobileSdk, Flute.LogLevel, Flute.Environment
 @_exported import Flute
 
-// CloudCommerce (Mastercard's Tap to Pay SDK) is linked through the target's dependencies but not
+// CloudCommerce (the Tap to Pay SDK) is linked through the target's dependencies but not
 // re-exported: Flute's API uses none of its types, and some of them share names with Flute's
 // (OperationType, TransactionDetails), which would make those names ambiguous in the app's code.
 
